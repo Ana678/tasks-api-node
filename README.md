@@ -62,7 +62,3 @@ The key highlight is the **Bulk Import via CSV**, where we applied the concepts 
 ---
 
 Developed by Ana Carolina
-
-```
-
-```
