@@ -1,0 +1,12 @@
+# Bibliotecas
+node_modules/
+
+# Dados locais (Banco de dados JSON)
+db.json
+
+# Logs e arquivos de sistema
+.DS_Store
+npm-debug.log*
+
+# Variáveis de ambiente
+.env
