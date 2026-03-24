@@ -1,4 +1,4 @@
-//  Baseclly this function takes the request, reads the incoming data, and tries to parse it as JSON.
+// This function takes the request, reads the incoming data, and tries to parse it as JSON.
 // If it can, it puts the result in req.body, and if it can't, it puts null.
 
 export async function json(req, res) {
