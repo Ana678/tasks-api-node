@@ -26,6 +26,43 @@ The key highlight is the **Bulk Import via CSV**, where we applied the concepts 
 ## 🚀 How to Run
 
 1. Clone the repository:
+
    ```bash
-   git clone [https://github.com/your-username/tasks-api-node.git](https://github.com/your-username/tasks-api-node.git)
+   git clone [https://github.com/Ana678/tasks-api-node.git](https://github.com/Ana678/tasks-api-node.git)
    ```
+
+2. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+3. Start the server:
+
+   ```bash
+   npm run dev
+   ```
+
+4. To import the CSV file:
+   ```bash
+   # With the server running, execute:
+   node streams/import-csv.js
+   ```
+
+## 📂 API Routes
+
+| Method   | Route                 | Description               |
+| :------- | :-------------------- | :------------------------ |
+| `GET`    | `/tasks`              | Lists all tasks           |
+| `POST`   | `/tasks`              | Creates a new task        |
+| `PUT`    | `/tasks/:id`          | Updates a task            |
+| `DELETE` | `/tasks/:id`          | Removes a task            |
+| `PATCH`  | `/tasks/:id/complete` | Toggles completion status |
+
+---
+
+Developed by Ana Carolina
+
+```
+
+```
