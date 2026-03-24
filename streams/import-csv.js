@@ -5,8 +5,8 @@ const csvPath = new URL('../tasks.csv', import.meta.url);
 
 async function importCSV() {
 
-    // Permite usar streams para ler o arquivo CSV, processar os dados e enviar
-    // para a API sem precisar esperar o upload completo
+    // Allows us to use streams to read the CSV file, process the data and send it
+    // to the API without having to wait for the complete upload
     const stream = fs.createReadStream(csvPath);
 
     const csvParser = parse({

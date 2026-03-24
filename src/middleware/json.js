@@ -1,5 +1,5 @@
-// Basicamente essa função pega a requisição, lê os dados que estão chegando, e tenta parsear como JSON.
-// Se conseguir, ele coloca o resultado no req.body, e se não conseguir, ele coloca null.
+//  Baseclly this function takes the request, reads the incoming data, and tries to parse it as JSON.
+// If it can, it puts the result in req.body, and if it can't, it puts null.
 
 export async function json(req, res) {
 
